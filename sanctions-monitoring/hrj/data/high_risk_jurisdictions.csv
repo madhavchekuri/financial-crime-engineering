@@ -1,0 +1,4 @@
+id,country,country_code,inclusion_date,create_date,update_date,is_active
+1,Synthetic Jurisdiction A,JUR_A,2026-12-01,2026-12-01,,Y
+2,Synthetic Jurisdiction B,JUR_B,2026-12-01,2026-12-01,,Y
+3,Synthetic Jurisdiction C,JUR_C,2026-12-01,2026-12-01,,N
